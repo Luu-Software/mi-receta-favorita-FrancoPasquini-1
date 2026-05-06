@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Asado</title>
+   <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Asado Argentino</h1>
+
+    <p>
+        Elegí esta receta porque cuando se come asado normalmente se junta la familia y los amigos
+        y pasar tiempo con la gente que mas quiero siempre es algo lindo
+    </p>
+
+    <img src="asado.jpg" alt="Asado argentino">
+
+    <h2>Ingredientes</h2>
+    <ul>
+        <li>2 kg de carne</li>
+        <li>Sal gruesa</li>
+        <li>Carbón o leña</li>
+        <li>Chorizos (opcional)</li>
+        <li>Morcillas (opcional)</li>
+    </ul>
+
+    <h2>Pasos</h2>
+    <ol>
+        <li>Encender el fuego hasta formar brasas.</li>
+        <li>Agregar la carne primero del lado del hueso o grasa.</li>
+        <li>Condimentar (opcional)</li>
+        <li>Cocinar lentamente durante 1 a 2 horas.</li>
+        <li>Dar vuelta la carne cuando esté dorada.</li>
+        <li>Agregar chorizos y morcillas si se desea.</li>
+        <li>Servir y disfrutar.</li>
+    </ol>
+
+    <a href="https://www.argentina.gob.ar/cocina" target="_blank">
+        Ver fuente de receta
+    </a>
+
+</body>
+</html>
